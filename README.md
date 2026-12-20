@@ -6,11 +6,12 @@ Static recreation of [splashyonline.com](https://splashyonline.com) for ongoing 
 
 - `index.html` — single-page Splashy site
 - `css/styles.css` — styles from the live site
-- `js/main.js` — logo QR modal
+- `js/main.js` — logo QR modal and product color selectors
 - `images/logo.png` — live logo
 - `images/SplashyQR.png` — QR for `https://www.splashyonline.com` (regenerated; live file was 404)
+- `images/products/` — current product photos
 
 ## Notes
 
-Content, WhatsApp catalogue links (`wa.me/c/94775490703`), and size-chart chat link match the live site at capture time.
+The current collection is listed directly on the page. Customers use WhatsApp (`https://wa.me/94775490703`) for more information and to place orders. The size-chart chat link is unchanged.
 Hosting cutover of www.splashyonline.com is separate — pull/deploy from this repo when ready.
