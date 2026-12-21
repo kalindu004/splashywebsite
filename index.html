@@ -9,7 +9,7 @@
   <meta property="og:title" content="Splashy — Swimming Essentials for Kids & Adults">
   <meta property="og:description" content="Genuine swimming products, carefully selected and available in Sri Lanka.">
   <link rel="icon" href="images/logo.png" type="image/png">
-  <link rel="stylesheet" href="css/styles.css?v=4">
+  <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body style="direction: ltr" dir="ltr">
   <main class="wrap">
@@ -80,14 +80,25 @@
                 </button>
               </div>
               <p class="product-desc">A towel for swimmers and all other athletes who want a compact and effective towel. Original Decathlon NABAIJI towel. Compact, quick drying. Extra-Large (L+) size (2.7 x 5 feet / 85x160 cm).</p>
-              <a
-                class="link-btn product-order"
-                href="https://wa.me/94775490703?text=Hi%2C%20I'd%20like%20to%20order%20Microfiber%20Towel%20Extra%20Large%20-%20L%2B%20(85x160cm)%20in%20Black."
-                target="_blank"
-                rel="noopener"
-              >
-                Order on WhatsApp
-              </a>
+              <div class="product-actions">
+                <a
+                  class="link-btn product-order"
+                  href="https://wa.me/94775490703?text=Hi%2C%20I'd%20like%20to%20order%20Microfiber%20Towel%20Extra%20Large%20-%20L%2B%20(85x160cm)%20in%20Black."
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Order on WhatsApp
+                </a>
+                <button
+                  type="button"
+                  class="size-chart-btn"
+                  id="towelSizeChartBtn"
+                  aria-haspopup="dialog"
+                  aria-controls="towelSizeChartModal"
+                >
+                  Size Chart
+                </button>
+              </div>
             </div>
           </article>
 
@@ -233,6 +244,23 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=2"></script>
+  <div id="towelSizeChartModal" class="modal size-chart-modal" role="dialog" aria-modal="true" aria-labelledby="towelSizeChartTitle" hidden>
+    <div class="modal-content size-chart-dialog" tabindex="-1">
+      <div class="size-chart-header">
+        <h2 id="towelSizeChartTitle">Swim Towel Size Chart</h2>
+        <button id="towelSizeChartClose" class="modal-close size-chart-close" aria-label="Close size chart" type="button">×</button>
+      </div>
+      <div class="size-chart-body">
+        <img
+          src="images/products/towel-size-chart.jpg"
+          alt="Swim towel size chart comparing S 42x55cm, M 65x90cm, L 80x130cm, and L+ 85x160cm towels with a 160 cm person, plus machine wash, quick dry, and compact design icons"
+          width="1024"
+          height="1024"
+        >
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
