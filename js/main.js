@@ -31,12 +31,13 @@
     });
   }
 
-  const sizeChartBtn = document.getElementById("towelSizeChartBtn");
+  const sizeChartButtons = document.querySelectorAll(".size-chart-btn");
   const sizeChartModal = document.getElementById("towelSizeChartModal");
   const sizeChartClose = document.getElementById("towelSizeChartClose");
   const sizeChartDialog = sizeChartModal ? sizeChartModal.querySelector(".size-chart-dialog") : null;
+  let sizeChartOpener = null;
 
-  if (sizeChartBtn && sizeChartModal && sizeChartClose && sizeChartDialog) {
+  if (sizeChartButtons.length && sizeChartModal && sizeChartClose && sizeChartDialog) {
     function getSizeChartFocusable() {
       return Array.from(
         sizeChartDialog.querySelectorAll(
@@ -45,7 +46,8 @@
       ).filter((el) => !el.hasAttribute("disabled") && el.offsetParent !== null);
     }
 
-    function openSizeChart() {
+    function openSizeChart(opener) {
+      sizeChartOpener = opener;
       sizeChartModal.hidden = false;
       document.body.classList.add("modal-open");
       sizeChartClose.focus();
@@ -54,10 +56,12 @@
     function closeSizeChart() {
       sizeChartModal.hidden = true;
       document.body.classList.remove("modal-open");
-      sizeChartBtn.focus();
+      if (sizeChartOpener) sizeChartOpener.focus();
     }
 
-    sizeChartBtn.addEventListener("click", openSizeChart);
+    sizeChartButtons.forEach((button) => {
+      button.addEventListener("click", () => openSizeChart(button));
+    });
 
     sizeChartClose.addEventListener("click", closeSizeChart);
     sizeChartModal.addEventListener("click", (event) => {

@@ -267,6 +267,8 @@
     .swatch-blue { background: #2f6f9f; }
     .swatch-green { background: #3f7d6c; }
     .swatch-white { background: #f8fafc; border-color: rgba(2, 16, 39, 0.35); }
+    .swatch-pink { background: #b67280; }
+    .swatch-teal { background: #2d717d; }
 
     .product-desc {
       margin: 0 0 16px;

@@ -9,7 +9,7 @@
   <meta property="og:title" content="Splashy — Swimming Essentials for Kids & Adults">
   <meta property="og:description" content="Genuine swimming products, carefully selected and available in Sri Lanka.">
   <link rel="icon" href="images/logo.png" type="image/png">
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
 </head>
 <body style="direction: ltr" dir="ltr">
   <main class="wrap">
@@ -93,6 +93,70 @@
                   type="button"
                   class="size-chart-btn"
                   id="towelSizeChartBtn"
+                  aria-haspopup="dialog"
+                  aria-controls="towelSizeChartModal"
+                >
+                  Size Chart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-media">
+              <img
+                class="product-image"
+                src="images/products/towel-m-pink.jpg"
+                alt="Pink NABAIJI microfiber towel, Medium M (65x90cm)"
+                width="1080"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="product-body">
+              <h3>Microfiber Towel Medium - M (65x90cm)</h3>
+              <p class="product-price">LKR 2,400.00</p>
+              <div class="color-selector" role="group" aria-label="Medium towel color">
+                <button
+                  type="button"
+                  class="color-btn"
+                  aria-pressed="true"
+                  data-color="Pink"
+                  data-src="images/products/towel-m-pink.jpg"
+                  data-alt="Pink NABAIJI microfiber towel, Medium M (65x90cm)"
+                  data-order="Microfiber Towel Medium - M (65x90cm) in Pink"
+                >
+                  <span class="swatch swatch-pink" aria-hidden="true"></span>
+                  Pink
+                </button>
+                <button
+                  type="button"
+                  class="color-btn"
+                  aria-pressed="false"
+                  data-color="Teal"
+                  data-src="images/products/towel-m-teal.jpg"
+                  data-alt="Teal NABAIJI microfiber towel, Medium M (65x90cm)"
+                  data-order="Microfiber Towel Medium - M (65x90cm) in Teal"
+                >
+                  <span class="swatch swatch-teal" aria-hidden="true"></span>
+                  Teal
+                </button>
+              </div>
+              <p class="product-desc">A towel for swimmers and all other athletes who want a compact and effective towel. Original Decathlon NABAIJI towel. Compact, quick drying. Medium (M) size (65x90 cm).</p>
+              <div class="product-actions">
+                <a
+                  class="link-btn product-order"
+                  href="https://wa.me/94775490703?text=Hi%2C%20I'd%20like%20to%20order%20Microfiber%20Towel%20Medium%20-%20M%20(65x90cm)%20in%20Pink."
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Order on WhatsApp
+                </a>
+                <button
+                  type="button"
+                  class="size-chart-btn"
+                  id="towelMSizeChartBtn"
                   aria-haspopup="dialog"
                   aria-controls="towelSizeChartModal"
                 >
@@ -261,6 +325,6 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=3"></script>
+  <script src="js/main.js?v=4"></script>
 </body>
 </html>
